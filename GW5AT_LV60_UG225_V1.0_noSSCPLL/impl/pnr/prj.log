@@ -1,0 +1,32 @@
+Reading netlist file: "E:\4.upload_version\USB32_GW5AT60_RWBW+DFU_Ver1.2\GW5AT_LV60_UG225_V1.0_noSSCPLL\impl\gwsynthesis\prj.vg"
+Parsing netlist file "E:\4.upload_version\USB32_GW5AT60_RWBW+DFU_Ver1.2\GW5AT_LV60_UG225_V1.0_noSSCPLL\impl\gwsynthesis\prj.vg" completed
+Processing netlist completed
+Reading constraint file: "E:\4.upload_version\USB32_GW5AT60_RWBW+DFU_Ver1.2\GW5AT_LV60_UG225_V1.0_noSSCPLL\src\constrs\top.cst"
+Physical Constraint parsed completed
+Running placement......
+[10%] Placement Phase 0 completed
+[20%] Placement Phase 1 completed
+[30%] Placement Phase 2 completed
+WARN  (TA1132) :  'sys_clk_p' was determined to be a clock but was not created.
+WARN  (TA1132) :  'cnt4_clr' was determined to be a clock but was not created.
+[50%] Placement Phase 3 completed
+Running routing......
+[60%] Routing Phase 0 completed
+[70%] Routing Phase 1 completed
+[80%] Routing Phase 2 completed
+[90%] Routing Phase 3 completed
+Running timing analysis......
+[95%] Timing analysis completed
+Placement and routing completed
+Bitstream generation in progress......
+Bitstream generation completed
+Running power analysis......
+[100%] Power analysis completed
+Generate file "E:\4.upload_version\USB32_GW5AT60_RWBW+DFU_Ver1.2\GW5AT_LV60_UG225_V1.0_noSSCPLL\impl\pnr\prj.power.html" completed
+Generate file "E:\4.upload_version\USB32_GW5AT60_RWBW+DFU_Ver1.2\GW5AT_LV60_UG225_V1.0_noSSCPLL\impl\pnr\prj.pin.html" completed
+Generate file "E:\4.upload_version\USB32_GW5AT60_RWBW+DFU_Ver1.2\GW5AT_LV60_UG225_V1.0_noSSCPLL\impl\pnr\prj.rpt.html" completed
+Generate file "E:\4.upload_version\USB32_GW5AT60_RWBW+DFU_Ver1.2\GW5AT_LV60_UG225_V1.0_noSSCPLL\impl\pnr\prj.rpt.txt" completed
+Generate file "E:\4.upload_version\USB32_GW5AT60_RWBW+DFU_Ver1.2\GW5AT_LV60_UG225_V1.0_noSSCPLL\impl\pnr\prj.tr.html" completed
+Generate file "E:\4.upload_version\USB32_GW5AT60_RWBW+DFU_Ver1.2\GW5AT_LV60_UG225_V1.0_noSSCPLL\impl\pnr\prj.tr" completed
+Wed Dec 23 16:06:52 2026
+

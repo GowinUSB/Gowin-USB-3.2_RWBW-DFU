@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE gowin-synthesis-project>
+<Project>
+    <Version>beta</Version>
+    <Device id="GW5AT-60B" package="UBGA225" speed="2" partNumber="GW5AT-LV60UG225C2/I1"/>
+    <FileList>
+        <File path="D:/Gowin/Gowin_V1.9.12.04_x64/IDE/ipcore/SSCPLL/data/sscpll.v" type="verilog"/>
+        <File path="D:/Gowin/Gowin_V1.9.12.04_x64/IDE/ipcore/SSCPLL/data/sscpll_wrap.v" type="verilog"/>
+    </FileList>
+    <OptionList>
+        <Option type="disable_insert_pad" value="1"/>
+        <Option type="enable_dsrm" value="1"/>
+        <Option type="include_path" value="D:/Gowin/Gowin_V1.9.12.04_x64/IDE/ipcore/SSCPLL/data"/>
+        <Option type="include_path" value="E:/4.upload_version/USB32_GW5AT60_RWBW+DFU_Ver1.1.1/GW5AT_LV60_UG225_V1.0/src/ip/sscpll/temp/SSCPLL"/>
+        <Option type="ip_version" value="1.5.1"/>
+        <Option type="output_file" value="sscpll.vg"/>
+        <Option type="output_template" value="sscpll_tmp.v"/>
+        <Option type="ram_balance" value="1"/>
+        <Option type="ram_rw_check" value="1"/>
+        <Option type="vcc" value=""/>
+        <Option type="vccx" value="3.3"/>
+        <Option type="verilog_language" value="sysv-2017"/>
+    </OptionList>
+</Project>
